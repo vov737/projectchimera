@@ -2,7 +2,7 @@
 
 Мой собственный браузер построен на Python 3.14.10 на Windows 10 x64 (с использованием Gemini 4 Hydrogen на моей собственной архитектуре с Cython для ускорения работы критических важных его частей.) / My own browser built on Python 3.14.10 on Windows 10 x64 (with using Gemini 4 Hydrogen on my own architecture with Cython for acceleration critical parts in my browser.)
 
-Но есть одна загвоздка: QuickJS-NG будет подмодулем моего браузера для обертки QuickJS-NG на Cython [смотри QUICKJS_SUBMODULE.md]. / But there's a catch: QuickJS-NG will be a submodule of my browser for the QuickJS-NG Cython wrapper [credit: QUICKJS_SUBMODULE.md {in Russian}].
+Но есть одна загвоздка: QuickJS-NG будет подмодулем моего браузера для обертки QuickJS-NG на Cython [смотри QUICKJS_SUBMODULE.md внутри архива]. / But there's a catch: QuickJS-NG will be a submodule of my browser for the QuickJS-NG Cython wrapper [credit: QUICKJS_SUBMODULE.md from archive {in Russian}].
 
 ⚠️ Все файлы внутри исходников репозитория устарели, там много старого кода от 5-месячной работы с Claude Sonnet 4.6-5-5.5 ещё оставалось, поэтому я и решился вычистить весь старый код, кроме документации. / All the files in the repository's source code had become outdated; they contained a lot of legacy code—leftovers from five months of work using Claude Sonnet 4.6, 5, and 5.5—so I decided to clear out all that old code, while keeping the documentation intact.
 
