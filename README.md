@@ -20,7 +20,7 @@ pip install pycurl selectolax lxml tinycss2 cssselect pyside6 pillow cython setu
 
 TODO:
 - [x] Доделать Cython-часть обёртки над QuickJS-NG и избавиться позже от `js/webapi.py` с `js/dom_shim.py` и `js/storage_shim.py`
-  > Finish the Cython portion of the wrapper for QuickJS-NG, and later remove `js/webapi.py` with `js/dom_shim.py` and `js|storage_shim.py`
+  > Finish the Cython portion of the wrapper for QuickJS-NG, and later remove `js/webapi.py` with `js/dom_shim.py` and `js/storage_shim.py`
 
 - [ ] Сделать крупные изменения в GUI и DevTools
      > Made significant changes in GUI and DevTools
