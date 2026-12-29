@@ -13,8 +13,8 @@ pip install pycurl selectolax lxml tinycss2 cssselect pyside6 pillow cython==3.2
 pip install pycurl selectolax lxml tinycss2 cssselect pyside6 pillow cython setuptools publicsuffixlist && python setup.py build_ext --inplace
 ```
 
-> Лицензии две: [LGPLv3](LICENSE) (на случай, если будут проблемы из-за использования pyside6, который базируется на Qt) и [zlib](LICENSE-ZLIB) для всего моего кода. QuickJS-NG лицензирован под лицензией MIT. | There are two licenses: [LGPLv3](LICENSE) (in case there are problems due to the use of pyside6, which is based on Qt) and [zlib](LICENSE-ZLIB) for all my code. QuickJS-NG are licensed under MIT license.
->> Иногда я могу задержаться с выпуском релизов моего браузера, у меня иногда есть на это время, а иногда его нет от слова совсем. Я очень хочу сделать свой крутой браузер и у меня есть мечта про конкуренцию с Firefox/Safari/Chrome/Ladybird и меня это очень мотивирует идти дальше в ногу со временем. | Sometimes I might fall behind on releasing updates for my browser; there are times when I have the time for it, and other times when I have absolutely none at all. I’m really keen on building a fantastic browser, and I dream of competing with the likes of Firefox, Safari, Chrome, and Ladybird and this really motivates me to keep moving forward and stay in step with the times.
+> Мой проект лицензирован под лицензией [zlib](LICENSE-ZLIB) для всего моего кода. | My project are licensed under [zlib](LICENSE-ZLIB) license for all my code.
+>> Иногда я могу задержаться с выпуском релизов моего браузера, у меня иногда есть на это время, а иногда его нет от слова совсем. Я очень хочу сделать свой крутой браузер и у меня есть мечта про конкуренцию с Firefox/Safari/Chrome/Ladybird/NetSurf и меня это очень мотивирует идти дальше в ногу со временем. | Sometimes I might fall behind on releasing updates for my browser; there are times when I have the time for it, and other times when I have absolutely none at all. I’m really keen on building a fantastic browser, and I dream of competing with the likes of Firefox, Safari, NetSurf, Chrome, and Ladybird and this really motivates me to keep moving forward and stay in step with the times.
 
 TODO:
 - [x] Доделать Cython-часть обёртки над QuickJS-NG и избавиться позже от `js/webapi.py` с `js/dom_shim.py` и `js/storage_shim.py`
@@ -35,6 +35,4 @@ TODO:
 
 - [ ] Выложить код JS-движка в будущем в отдельный репозиторий и уточнить впоследствии его название при публикации
   >  Move the JS engine code to a separate repository in the future, and finalize its name at the time of publication.
-
-
-## Вот мой канал в Telegram [на русском]: https://t.me/chimera16_2010 (или https://t.me/s/chimera16_2010) | Here is my channel in Telegram [in Russian]: https://t.me/chimera16_2010 (or https://t.me/s/chimera16_2010)
+  >> Мой JS-движок также будет под zlib, как и браузер (и даже возможно исходники браузера наконец-то полностью выложу) | My JS engine will also be under the zlib license, just like the browser (and I might even finally release the browser's source code in its entirety).
