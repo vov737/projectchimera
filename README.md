@@ -30,8 +30,8 @@ TODO:
 - [ ] Доделать дизайн браузера и сделать его кастомизируемым :)
   > Finish design in my browser and make it customizable :)
 
-- [ ] Разобраться с лицензированием кода после начала Alpha 1 (0.1.0)
-  > Address code licensing following start the Alpha 1 (0.1.0)
+- [x] Разобраться с лицензированием моего кода
+  > Sort out the licensing for my code.
 
 - [ ] Выложить код JS-движка в будущем в отдельный репозиторий и уточнить впоследствии его название при публикации
   >  Move the JS engine code to a separate repository in the future, and finalize its name at the time of publication.
