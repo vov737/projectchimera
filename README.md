@@ -37,5 +37,4 @@ TODO:
   >  Move the JS engine code to a separate repository in the future, and finalize its name at the time of publication.
 
 
-
-> Вот мой канал в Telegram [на русском]: https://t.me/chimera16_2010 (или https://t.me/s/chimera16_2010) | Here is my channel in Telegram [in Russian]: https://t.me/chimera16_2010 (or https://t.me/s/chimera16_2010)
+## Вот мой канал в Telegram [на русском]: https://t.me/chimera16_2010 (или https://t.me/s/chimera16_2010) | Here is my channel in Telegram [in Russian]: https://t.me/chimera16_2010 (or https://t.me/s/chimera16_2010)
