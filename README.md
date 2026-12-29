@@ -27,5 +27,8 @@ TODO:
 - [ ] Переделать полностью в будущем JS-часть браузера, чтобы избавиться от MIT из QuickJS-NG и в целом сделать проект независимым от сторонних JS-движков (начиная с 0.1.0 | Alpha 1)
   > Completely overhaul the browser's JS component in the future to remove the MIT-licensed code from QuickJS-NG and, more broadly, make the project independent of third-party JS engines (starting from 0.1.0 | Alpha 1)
 
-- [ ] Доделать дизайн браузера и сделать его кастомизируемым
-  > Finish design in my browser and make it customizable
+- [ ] Доделать дизайн браузера и сделать его кастомизируемым :)
+  > Finish design in my browser and make it customizable :)
+
+- [ ] Разобраться с лицензированием кода после начала Alpha 1 (0.1.0)
+  > Address code licensing following start the Alpha 1 (0.1.0)
