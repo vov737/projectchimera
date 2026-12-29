@@ -32,3 +32,6 @@ TODO:
 
 - [ ] Разобраться с лицензированием кода после начала Alpha 1 (0.1.0)
   > Address code licensing following start the Alpha 1 (0.1.0)
+
+- [ ] Выложить код JS-движка в будущем в отдельный репозиторий и уточнить впоследствии его название при публикации
+  >  Move the JS engine code to a separate repository in the future, and finalize its name at the time of publication.
