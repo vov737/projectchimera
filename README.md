@@ -22,9 +22,12 @@ TODO:
 - [x] Доделать Cython-часть обёртки над QuickJS-NG и избавиться позже от `js/webapi.py` с `js/dom_shim.py` и `js/storage_shim.py`
   > Finish the Cython portion of the wrapper for QuickJS-NG, and later remove `js/webapi.py` with `js/dom_shim.py` and `js/storage_shim.py`
 
-- [ ] Сделать крупные изменения в GUI и DevTools
+- [x] Сделать крупные изменения в GUI и DevTools
      > Made significant changes in GUI and DevTools
      >> Там лишь отображение псевдо-DOM, потребления памяти у QuickJS-NG, запросов по сети и их кукисов, информация внутри IndexedDB/localStorage-sessionStorage и в целом HTML-код сайта | It displays a representation of the pseudo-DOM, QuickJS-NG memory usage, network requests and their associated cookies, data stored within IndexedDB/localStorage/sessionStorage, and the site's HTML code in general.
 
-- [x] Продолжать работу над браузером :)
-  > Continuing to work on my browser :)
+- [ ] Переделать полностью в будущем JS-часть браузера, чтобы избавиться от MIT из QuickJS-NG и в целом сделать проект независимым от сторонних JS-движков (начиная с 0.1.0 | Alpha 1)
+  > Completely overhaul the browser's JS component in the future to remove the MIT-licensed code from QuickJS-NG and, more broadly, make the project independent of third-party JS engines (starting from 0.1.0 | Alpha 1)
+
+- [ ] Доделать дизайн браузера и сделать его кастомизируемым
+  > Finish design in my browser and make it customizable
