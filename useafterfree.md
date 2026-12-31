@@ -1,5 +1,4 @@
-# Postmortem: Use-After-Free и `READ at 0x0` в `DOMNode.remove_child` (Cython + Python 3.14)
-# Created with Gemini 4 Helium
+# Postmortem: Use-After-Free и `READ at 0x0` в `DOMNode.remove_child` (Cython + Python 3.14) [Created with Gemini 4 Helium] {Outdated}
 
 ## Симптом | Symptom
 
