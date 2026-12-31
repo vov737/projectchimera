@@ -30,6 +30,9 @@ TODO:
 - [ ] Доделать дизайн браузера и сделать его кастомизируемым :)
   > Finish design in my browser and make it customizable :)
 
+- [ ] Сделать англоязычный интерфейс браузера уже после Нового года в Alpha 1 (0.1.0)
+  > Implement an English-language browser interface sometime after the New Year in the Alpha 1 (0.1.0)
+
 - [x] Разобраться с лицензированием моего кода
   > Sort out the licensing for my code.
 
