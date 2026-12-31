@@ -17,8 +17,8 @@ pip install pycurl selectolax lxml tinycss2 cssselect pyside6 pillow cython setu
 >> Иногда я могу задержаться с выпуском релизов моего браузера, у меня иногда есть на это время, а иногда его нет от слова совсем. Я очень хочу сделать свой крутой браузер и у меня есть мечта про конкуренцию с Firefox/Safari/Chrome/Ladybird/NetSurf и меня это очень мотивирует идти дальше в ногу со временем. | Sometimes I might fall behind on releasing updates for my browser; there are times when I have the time for it, and other times when I have absolutely none at all. I’m really keen on building a fantastic browser, and I dream of competing with the likes of Firefox, Safari, NetSurf, Chrome, and Ladybird and this really motivates me to keep moving forward and stay in step with the times.
 
 TODO:
-- [x] Доделать Cython-часть обёртки над QuickJS-NG и избавиться позже от `js/webapi.py` с `js/dom_shim.py` и `js/storage_shim.py`
-  > Finish the Cython portion of the wrapper for QuickJS-NG, and later remove `js/webapi.py` with `js/dom_shim.py` and `js/storage_shim.py`
+- [x] Доделать Cython-часть обёртки над QuickJS-NG и избавиться позже от `js/webapi.py` с `js/dom_shim.py` и `js/storage_shim.py` (устарело в связи с началом написания собственного JS-движка)
+  > Finish the Cython portion of the wrapper for QuickJS-NG, and later remove `js/webapi.py` with `js/dom_shim.py` and `js/storage_shim.py` (outdated due to started writing my own JS engine)
 
 - [x] Сделать крупные изменения в GUI и DevTools
      > Made significant changes in GUI and DevTools
