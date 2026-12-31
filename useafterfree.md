@@ -2,7 +2,7 @@
 
 ## Симптом | Symptom
 
-При открытии реальных сайтов (Wikipedia, Google [with their reCAPTCHA]) во внутренней (ещё пока что не вышедшей версии) Chimera стабильно падал с `EXCEPTION_ACCESS_VIOLATION` в нативном модуле `dom.cp314-win_amd64.pyd`:
+При открытии реальных сайтов (Wikipedia, Google [with their reCAPTCHA]) во внутренней (ещё пока что не вышедшей [устарело]) версии Chimera стабильно падал с `EXCEPTION_ACCESS_VIOLATION` в нативном модуле `dom.cp314-win_amd64.pyd`:
 
 ```text
 === CHIMERA NATIVE C CRASH ===
