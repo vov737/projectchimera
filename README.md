@@ -36,6 +36,6 @@ TODO:
 - [x] Разобраться с лицензированием моего кода
   > Sort out the licensing for my code.
 
-- [ ] Выложить код JS-движка в будущем в отдельный репозиторий и уточнить впоследствии его название при публикации
+- [x] Выложить код JS-движка в будущем в отдельный репозиторий и уточнить впоследствии его название при публикации
   >  Move the JS engine code to a separate repository in the future, and finalize its name at the time of publication.
   >> Мой JS-движок также будет под zlib, как и браузер (и даже возможно исходники браузера наконец-то полностью выложу) | My JS engine will also be under the zlib license, just like the browser (and I might even finally release the browser's source code in its entirety).
