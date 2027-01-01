@@ -1,6 +1,6 @@
 # Project "Chimera"
 
-Мой собственный браузер построен на Python 3.14.10 на Windows 10 x64 (с использованием Gemini [4] Helium на моей собственной архитектуре с Cython для ускорения работы критических важных его частей.) / My own browser built on Python 3.14.10 on Windows 10 x64 (with using Gemini [4] Helium on my own architecture with Cython for acceleration critical parts in my browser.) {Но есть одна загвоздка: QuickJS-NG будет подмодулем моего браузера для обертки QuickJS-NG на Cython. / But there's a catch: QuickJS-NG will be a submodule of my browser for the QuickJS-NG Cython wrapper.}
+Мой собственный браузер построен на Python 3.14.10 на Windows 10 x64 (с использованием Gemini [4] Helium на моей собственной архитектуре с Cython для ускорения работы критических важных его частей.) / My own browser built on Python 3.14.10 on Windows 10 x64 (with using Gemini [4] Helium on my own architecture with Cython for acceleration critical parts in my browser.)
 
 ⚠️ Все файлы внутри исходников репозитория устарели, там много старого кода от 5-месячной работы с Claude Sonnet 4.6-5-5.5 ещё оставалось, поэтому я и решился вычистить весь старый код (сейчас я программирую свой браузер с Gemini [4] Helium). / All the files in the repository's source code were outdated; they contained a lot of legacy code—leftovers from five months of work using Claude Sonnet 4.6–5–5.5—so I decided to clear out all that old code (I am currently programming my own browser, using Gemini [4] Helium).
 
